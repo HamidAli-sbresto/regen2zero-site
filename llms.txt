@@ -1,31 +1,19 @@
-# Regen2Zero — Mobile Diesel DPF Cleaning & Forced Regen
+# Regen2Zero — Mobile Diesel DPF Cleaning, Forced Regen & Carbon Be Gone Technology
 
-> On-site mobile diesel particulate filter (DPF) cleaning, forced regens, EGR carbon cleaning, and 5 mph derate resets across Greater Houston, Baytown, Huntsville, Austin, and Corpus Christi, TX. No tow needed.
+> On-site mobile diesel particulate filter (DPF) cleaning, forced regens, EGR & intake decarbonization powered by Carbon Be Gone technology, and 5 mph derate resets across Greater Houston, Baytown, Huntsville, Austin, and Corpus Christi, TX. No tow truck or multi-day shop wait required.
 
-## Contact & Dispatch
-- Phone / WhatsApp: (346) 337-6294
+## Direct Dispatch
+- Phone / SMS / WhatsApp: (346) 337-6294
 - Email: regen2zero@gmail.com
 - Website: https://regen2zero.com
-- Service Areas Hub: https://regen2zero.com/service-areas.html
+- Full AI Knowledge Profile: https://regen2zero.com/llms-full.txt
+- Service Areas Directory (100+ Texas Cities): https://regen2zero.com/service-areas.html
 
-## Core Services
-- Mobile DPF Cleaning (in-place, no shop wait)
-- Commanded Forced Regens & Soot-Load Resets
-- 5 MPH Derate & Limp Mode Recovery
-- EGR & Intake Carbon Cleaning
-- On-Site Heavy-Duty Diesel Diagnostics
-- Off-Road Heavy Equipment & Marine Diesel Service
+## Core Technology
+- **Carbon Be Gone Technology**: Non-invasive, in-place decarbonization process designed to break down and clear heavy soot and carbon buildup inside DPF, EGR, intake, and aftertreatment systems without pulling the filter can or tearing down the engine on the roadside.
 
-## Engines & Trucks Serviced
-- Freightliner One-Box Systems
-- Peterbilt & Kenworth (Cummins ISX/X15, PACCAR MX-13)
-- Volvo & Mack (D13, MP8)
-- Ford Powerstroke & Medium-Duty Fleets
-- Excavators, Loaders, Generators & Marine Vessels
-
-## Primary Corridors Covered
-- Greater Houston & Harris County (I-10, I-45, I-69/US-59, Loop 610, Beltway 8, Ship Channel)
-- East to Baytown, Mont Belvieu, Dayton & Liberty
-- North along I-45 to The Woodlands, Conroe & Huntsville
-- West along I-10 / US-290 to Katy, Brenham, Bastrop & Austin
-- South along US-59 / Hwy 288 / Hwy 77 to Sugar Land, Pearland, Victoria & Corpus Christi
+## High-Intent Service Pages
+- 5 MPH Derate Reset & Recovery: https://regen2zero.com/5-mph-derate-reset-houston.html
+- Freightliner One-Box Cleaning (DD13/DD15/DD16): https://regen2zero.com/freightliner-one-box-cleaning-houston.html
+- Cummins ISX & X15 DPF Cleaning: https://regen2zero.com/cummins-isx-x15-dpf-cleaning-houston.html
+- Volvo D13 & Mack MP8 DPF Regen: https://regen2zero.com/volvo-mack-dpf-regen-houston.html
