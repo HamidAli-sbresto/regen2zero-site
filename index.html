@@ -1,399 +1,313 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Regen2Zero | Mobile DPF Cleaning, Forced Regens & Derate Resets — Greater Houston</title>
-  <meta name="description" content="Same-day mobile DPF cleaning, forced regens, and derate resets in Greater Houston. No-tow mobile dispatch to your yard or roadside. Call (346) 337-6294." />
-  <link rel="canonical" href="https://regen2zero.com/" />
-  <link rel="icon" type="image/jpeg" href="/assets/logo.jpg" />
-
-  <!-- Open Graph / Social Share Tags -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://regen2zero.com/" />
-  <meta property="og:title" content="Regen2Zero | Mobile DPF Cleaning & Forced Regens — Greater Houston" />
-  <meta property="og:description" content="Same-day no-tow mobile dispatch for forced regens, 5 mph derate resets, and DPF/EGR diagnostics across Greater Houston. Call (346) 337-6294." />
-  <meta property="og:image" content="https://regen2zero.com/assets/logo.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Regen2Zero | Mobile DPF & Regen Dispatch — Greater Houston" />
-  <meta name="twitter:description" content="Truck in derate? We come to you and get you rolling. Call (346) 337-6294." />
-  <meta name="twitter:image" content="https://regen2zero.com/assets/logo.jpg" />
-
+  <title>Regen2Zero | Mobile Diesel DPF Cleaning & Forced Regen — Greater Houston</title>
+  <meta name="description" content="On-site mobile DPF cleaning, forced regens, EGR & 5 mph derate resets across Greater Houston. Trucks, fleets, heavy equipment & marine diesel. Call (346) 337-6294." />
   <script src="https://cdn.tailwindcss.com"></script>
-  <style>html { scroll-behavior: smooth; }</style>
-
-  <!-- LocalBusiness + FAQPage Schema (SEO & AEO) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "AutoRepair",
-        "name": "Regen2Zero",
-        "description": "Same-day mobile DPF cleaning, forced regens, and derate resets in Greater Houston. No-tow mobile dispatch to your fleet yard, warehouse, or roadside.",
-        "url": "https://regen2zero.com",
-        "telephone": "+1-346-337-6294",
-        "email": "regen2zero@gmail.com",
-        "image": "https://regen2zero.com/assets/logo.jpg",
-        "areaServed": [
-          "Houston, TX", "Houston Ship Channel", "Port of Houston", "Baytown, TX",
-          "Pasadena, TX", "Katy, TX", "Sugar Land, TX", "Pearland, TX",
-          "Humble, TX", "Conroe, TX", "Brookshire, TX"
-        ],
-        "serviceType": [
-          "Mobile Forced Regen",
-          "DPF Cleaning and Diagnostics",
-          "Derate Reset",
-          "EGR and One Box Troubleshooting"
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Can you clear a 5 mph derate on-site without towing the truck?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Regen2Zero dispatches directly to your truck's location in Greater Houston with heavy-duty OEM-level diagnostics to run forced regens, diagnose aftertreatment faults, and clear qualifying derates without a tow bill."
-            }
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            asphalt: '#0b0b0c',
+            steel: '#141416',
+            plate: '#1c1c1f',
+            safety: '#f5b700',
+            concrete: '#d4d4d8',
           },
-          {
-            "@type": "Question",
-            "name": "Which diesel engines and commercial trucks do you service?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "We service Class 8 semis, dump trucks, box trucks, and commercial fleets powered by Cummins, Detroit Diesel, PACCAR, Volvo, Mack, and medium-duty diesel engines."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What areas around Houston does Regen2Zero cover?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "We dispatch across Greater Houston including the Houston Ship Channel, Port of Houston, Baytown, Pasadena, Katy, Sugar Land, Pearland, Humble, Conroe, and Brookshire."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do you offer fleet pricing or pre-book discounts?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. We offer a New Fleet Intro Rate for commercial accounts with multiple vehicles and a Pre-Book & Save $250 promotion on qualifying scheduled services."
-            }
+          fontFamily: {
+            display: ['"Barlow Condensed"', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
           }
-        ]
+        }
       }
-    ]
-  }
+    }
   </script>
 </head>
-<body class="bg-slate-950 text-slate-100 antialiased selection:bg-amber-500 selection:text-slate-950">
+<body class="bg-asphalt text-zinc-100 font-sans antialiased selection:bg-safety selection:text-black">
 
-  <header class="sticky top-0 z-50 border-b border-slate-800 bg-slate-950/95 backdrop-blur">
-    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
-      <a href="#" class="flex items-center rounded-lg bg-white px-2.5 py-1 shadow-sm">
-        <img src="/assets/logo.jpg" alt="Regen2Zero — Emission & DPF Services" class="h-8 w-auto sm:h-9" />
+  <!-- Top Dispatch Strip -->
+  <div class="bg-safety text-black text-xs font-bold uppercase tracking-wider">
+    <div class="max-w-6xl mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-2">
+      <span>Greater Houston Mobile Dispatch &bull; No Tow Needed</span>
+      <a href="tel:3463376294" class="underline decoration-2 underline-offset-2 hover:opacity-80">Call / Text: (346) 337-6294</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-asphalt/95 backdrop-blur border-b border-zinc-800">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <img src="assets/logo.jpg" alt="Regen2Zero logo" class="h-10 w-10 object-cover border border-zinc-700" onerror="this.style.display='none'" />
+        <span class="font-display text-2xl font-extrabold uppercase tracking-wide text-white">Regen<span class="text-safety">2</span>Zero</span>
       </a>
-      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
-        <a href="#services" class="hover:text-white transition">Services</a>
-        <a href="#offers" class="hover:text-white transition">Offers</a>
-        <a href="#areas" class="hover:text-white transition">Service Area</a>
-        <a href="#faq" class="hover:text-white transition">FAQ</a>
-        <a href="#quote" class="hover:text-white transition">Request Dispatch</a>
+      <nav class="hidden md:flex items-center gap-6 text-xs font-semibold uppercase tracking-wider text-zinc-300">
+        <a href="#services" class="hover:text-safety transition">Services</a>
+        <a href="#gallery" class="hover:text-safety transition">Field Work</a>
+        <a href="#offers" class="hover:text-safety transition">Fleet Rates</a>
+        <a href="#areas" class="hover:text-safety transition">Service Area</a>
+        <a href="#faq" class="hover:text-safety transition">FAQ</a>
       </nav>
-      <div class="flex items-center gap-2">
-        <a href="https://wa.me/13463376294?text=Hi%20Regen2Zero%2C%20I%20need%20mobile%20DPF%2Fregen%20service%20in%20Greater%20Houston."
-           target="_blank" rel="noopener"
-           class="hidden sm:inline-flex items-center rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-3 py-2 text-sm font-semibold text-emerald-400 hover:bg-emerald-500/20 transition">
-          WhatsApp
-        </a>
-        <a href="tel:+13463376294"
-           class="inline-flex items-center rounded-lg bg-amber-500 px-4 py-2 text-sm font-bold text-slate-950 hover:bg-amber-400 transition">
-          (346) 337-6294
-        </a>
-      </div>
+      <a href="#quote" class="bg-safety text-black font-display font-bold uppercase tracking-wider text-sm px-4 py-2 hover:bg-yellow-400 transition">
+        Dispatch Now
+      </a>
     </div>
   </header>
 
-  <section class="relative overflow-hidden border-b border-slate-800 bg-gradient-to-b from-slate-900 to-slate-950">
-    <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-24">
-      <div class="max-w-3xl">
-        <div class="mb-5 inline-flex flex-wrap items-center gap-2 rounded-full border border-amber-500/30 bg-amber-500/10 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-amber-400">
-          Same-Day DPF Resets &bull; No-Tow Mobile Dispatch &bull; Greater Houston
+  <!-- Hero with Real Job-Site Backdrop -->
+  <section class="relative border-b border-zinc-800 overflow-hidden">
+    <div class="absolute inset-0">
+      <img src="assets/gallery/mobile-dpf-techs-houston.jpg" alt="Regen2Zero technicians servicing diesel engine in Houston" class="w-full h-full object-cover object-center opacity-30" />
+      <div class="absolute inset-0 bg-gradient-to-r from-asphalt via-asphalt/85 to-asphalt/40"></div>
+    </div>
+    <div class="relative max-w-6xl mx-auto px-4 py-20 md:py-28">
+      <div class="max-w-2xl">
+        <div class="inline-block border-l-4 border-safety pl-3 mb-5 text-xs font-bold uppercase tracking-[0.2em] text-safety">
+          Mobile Diesel &bull; Heavy-Duty &bull; Fleet &bull; Marine
         </div>
-        <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-6xl">
-          Truck in Derate? We Come to You &amp; Get You Rolling.
+        <h1 class="font-display text-5xl sm:text-6xl md:text-7xl font-extrabold uppercase leading-[0.95] tracking-tight text-white">
+          In 5 MPH Derate?<br />
+          <span class="text-safety">We Come To The Truck.</span>
         </h1>
-        <p class="mt-5 text-lg text-slate-300 sm:text-xl leading-relaxed">
-          On-site <strong class="text-white">forced regens</strong>, <strong class="text-white">derate resets</strong>, and <strong class="text-white">mobile DPF diagnostics &amp; cleaning</strong> for Class 8 semis, box trucks, and commercial fleets across Greater Houston. Skip the tow bill and shop wait times.
+        <p class="mt-5 text-zinc-300 text-base md:text-lg leading-relaxed max-w-xl">
+          On-site forced regens, DPF &amp; EGR cleaning, and limp-mode resets across Greater Houston. Skip the tow truck and the 3-day shop wait.
         </p>
-
-        <div class="mt-8 flex flex-col sm:flex-row gap-3">
-          <a href="tel:+13463376294"
-             class="inline-flex items-center justify-center rounded-xl bg-amber-500 px-6 py-4 text-base font-extrabold text-slate-950 shadow-lg shadow-amber-500/20 hover:bg-amber-400 transition">
-            Call Dispatch: (346) 337-6294
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="tel:3463376294" class="bg-safety text-black font-display font-extrabold uppercase tracking-wider text-lg px-7 py-3.5 hover:bg-yellow-400 transition">
+            Call (346) 337-6294
           </a>
-          <a href="https://wa.me/13463376294?text=Hi%20Regen2Zero%2C%20I%20need%20a%20mobile%20DPF%2Fregen%20quote.%20Truck%20make%2Fyear%3A%20"
-             target="_blank" rel="noopener"
-             class="inline-flex items-center justify-center rounded-xl border border-emerald-500/50 bg-emerald-500/10 px-6 py-4 text-base font-bold text-emerald-400 hover:bg-emerald-500/20 transition">
-            Message on WhatsApp
-          </a>
-          <a href="#quote"
-             class="inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-900 px-6 py-4 text-base font-semibold text-white hover:bg-slate-800 transition">
-            Request Callback
+          <a href="https://wa.me/13463376294" target="_blank" rel="noopener" class="bg-steel border border-zinc-600 text-white font-display font-bold uppercase tracking-wider text-lg px-7 py-3.5 hover:border-safety hover:text-safety transition">
+            WhatsApp Dispatch
           </a>
         </div>
-
-        <div class="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-4">
-          <div class="rounded-lg border border-slate-800 bg-slate-900/70 p-3">
-            <div class="text-sm font-bold text-white">Same-Day DPF Resets</div>
-            <div class="text-xs text-slate-400">Fast yard or roadside response</div>
-          </div>
-          <div class="rounded-lg border border-slate-800 bg-slate-900/70 p-3">
-            <div class="text-sm font-bold text-white">No-Tow Mobile Dispatch</div>
-            <div class="text-xs text-slate-400">We come straight to your truck</div>
-          </div>
-          <div class="rounded-lg border border-slate-800 bg-slate-900/70 p-3">
-            <div class="text-sm font-bold text-amber-400">Pre-Book &amp; Save $250</div>
-            <div class="text-xs text-slate-400">On qualifying fleet/service bookings</div>
-          </div>
-          <div class="rounded-lg border border-slate-800 bg-slate-900/70 p-3">
-            <div class="text-sm font-bold text-white">New Fleet Intro Rate</div>
-            <div class="text-xs text-slate-400">Special pricing for new accounts</div>
-          </div>
+        <div class="mt-10 pt-6 border-t border-zinc-800 grid grid-cols-2 sm:grid-cols-4 gap-4 text-xs uppercase tracking-wider text-zinc-400">
+          <div><strong class="block text-white font-display text-lg">Freightliner</strong>One-Box Systems</div>
+          <div><strong class="block text-white font-display text-lg">Peterbilt / KW</strong>Cummins &amp; PACCAR</div>
+          <div><strong class="block text-white font-display text-lg">Volvo / Mack</strong>D13 &amp; MP8</div>
+          <div><strong class="block text-white font-display text-lg">Powerstroke</strong>&amp; Off-Road / Marine</div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="services" class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-    <div class="max-w-2xl">
-      <h2 class="text-3xl font-extrabold text-white">Mobile Aftertreatment Services</h2>
-      <p class="mt-2 text-slate-400">Heavy-duty diagnostics and on-site service for Cummins, Detroit Diesel, PACCAR, Volvo/Mack, and medium-duty commercial diesels.</p>
+  <!-- Services -->
+  <section id="services" class="py-16 md:py-20 px-4 max-w-6xl mx-auto border-b border-zinc-800">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+      <div>
+        <span class="text-safety text-xs font-bold uppercase tracking-[0.2em]">On-Site Capabilities</span>
+        <h2 class="font-display text-4xl md:text-5xl font-extrabold uppercase text-white mt-1">DPF &amp; Regen Services</h2>
+      </div>
+      <p class="text-zinc-400 text-sm max-w-md">Everything performed at your yard, truck stop, dock, or job site with commercial diagnostic gear.</p>
     </div>
 
-    <div class="mt-10 grid gap-6 md:grid-cols-3">
-      <div class="rounded-2xl border border-slate-800 bg-slate-900 p-6">
-        <h3 class="text-xl font-bold text-white">Forced Regens &amp; Soot Clearing</h3>
-        <p class="mt-3 text-sm text-slate-300 leading-relaxed">
-          Computerized parked regenerations with live temperature, differential pressure, and NOx sensor monitoring to safely burn off excess soot and clear active regen lockouts.
-        </p>
+    <div class="grid grid-cols-1 md:grid-cols-3 border-t border-l border-zinc-800">
+      <div class="bg-steel p-6 border-r border-b border-zinc-800">
+        <div class="text-safety font-display text-sm font-bold tracking-widest mb-2">01</div>
+        <h3 class="font-display text-2xl font-bold uppercase text-white">Mobile DPF Cleaning</h3>
+        <p class="text-zinc-400 text-sm mt-2 leading-relaxed">In-place diesel particulate filter carbon and soot cleaning without pulling the can or waiting days at a dealership.</p>
       </div>
-      <div class="rounded-2xl border border-slate-800 bg-slate-900 p-6">
-        <h3 class="text-xl font-bold text-white">Derate Resets &amp; Diagnostics</h3>
-        <p class="mt-3 text-sm text-slate-300 leading-relaxed">
-          Full OEM-level fault code scanning for 5 mph / limp-mode derates, DEF/SCR faults, dosing issues, and aftertreatment sensor errors—accurate diagnosis before you replace parts.
-        </p>
+      <div class="bg-steel p-6 border-r border-b border-zinc-800">
+        <div class="text-safety font-display text-sm font-bold tracking-widest mb-2">02</div>
+        <h3 class="font-display text-2xl font-bold uppercase text-white">Forced Regens &amp; Resets</h3>
+        <p class="text-zinc-400 text-sm mt-2 leading-relaxed">Commanded parked regens, soot-load resets, and clearing active DPF warning lights on Class 6–8 trucks.</p>
       </div>
-      <div class="rounded-2xl border border-slate-800 bg-slate-900 p-6">
-        <h3 class="text-xl font-bold text-white">DPF, EGR &amp; One Box Service</h3>
-        <p class="mt-3 text-sm text-slate-300 leading-relaxed">
-          On-site inspection, soot-level resets, and DPF/DOC/EGR troubleshooting to keep your trucks compliant, fuel-efficient, and running without repeat breakdowns.
-        </p>
+      <div class="bg-steel p-6 border-r border-b border-zinc-800">
+        <div class="text-safety font-display text-sm font-bold tracking-widest mb-2">03</div>
+        <h3 class="font-display text-2xl font-bold uppercase text-white">5 MPH Derate Recovery</h3>
+        <p class="text-zinc-400 text-sm mt-2 leading-relaxed">Emergency limp-mode diagnostics and clearing so your driver can get back on the load instead of booking a heavy wrecker.</p>
       </div>
-    </div>
-  </section>
-
-  <section id="offers" class="border-y border-slate-800 bg-slate-900/50">
-    <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-      <div class="grid gap-6 md:grid-cols-2">
-        <div class="rounded-2xl border border-amber-500/40 bg-slate-950 p-7">
-          <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Limited Pre-Book Offer</span>
-          <h3 class="mt-2 text-2xl font-extrabold text-white">Pre-Book &amp; Save $250</h3>
-          <p class="mt-2 text-sm text-slate-300">
-            Schedule your preventive DPF cleaning or aftertreatment service ahead of time and lock in up to $250 off qualifying packages. Avoid emergency downtime before it hits.
-          </p>
-          <a href="#quote" class="mt-5 inline-flex items-center text-sm font-bold text-amber-400 hover:text-amber-300">Claim This Offer &rarr;</a>
-        </div>
-        <div class="rounded-2xl border border-slate-700 bg-slate-950 p-7">
-          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Commercial Accounts</span>
-          <h3 class="mt-2 text-2xl font-extrabold text-white">New Fleet Intro Rate</h3>
-          <p class="mt-2 text-sm text-slate-300">
-            Managing multiple semis, dump trucks, box trucks, or vocational rigs? Ask about our discounted introductory rate and recurring preventive regen schedules across your yard.
-          </p>
-          <a href="tel:+13463376294" class="mt-5 inline-flex items-center text-sm font-bold text-emerald-400 hover:text-emerald-300">Call for Fleet Pricing &rarr;</a>
-        </div>
+      <div class="bg-steel p-6 border-r border-b border-zinc-800">
+        <div class="text-safety font-display text-sm font-bold tracking-widest mb-2">04</div>
+        <h3 class="font-display text-2xl font-bold uppercase text-white">EGR &amp; Intake Carbon Clean</h3>
+        <p class="text-zinc-400 text-sm mt-2 leading-relaxed">Restore airflow and reduce repeat regens on high-idle vocational trucks, dump trucks, and box trucks.</p>
+      </div>
+      <div class="bg-steel p-6 border-r border-b border-zinc-800">
+        <div class="text-safety font-display text-sm font-bold tracking-widest mb-2">05</div>
+        <h3 class="font-display text-2xl font-bold uppercase text-white">On-Site Diesel Diagnostics</h3>
+        <p class="text-zinc-400 text-sm mt-2 leading-relaxed">Pinpoint pressure sensor faults, doser issues, and aftertreatment codes before parts get thrown at the engine.</p>
+      </div>
+      <div class="bg-steel p-6 border-r border-b border-zinc-800">
+        <div class="text-safety font-display text-sm font-bold tracking-widest mb-2">06</div>
+        <h3 class="font-display text-2xl font-bold uppercase text-white">Off-Road &amp; Marine Diesel</h3>
+        <p class="text-zinc-400 text-sm mt-2 leading-relaxed">Scheduled carbon cleanings and regen service for excavators, loaders, generators, and commercial marine vessels.</p>
       </div>
     </div>
   </section>
 
-  <section id="areas" class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-    <h2 class="text-3xl font-extrabold text-white">Serving Greater Houston</h2>
-    <p class="mt-2 max-w-2xl text-slate-400">Mobile dispatch direct to your fleet yard, warehouse, job site, or truck stop across the Houston metro and industrial corridors:</p>
-    <div class="mt-6 flex flex-wrap gap-2">
-      <span class="rounded-full border border-slate-800 bg-slate-900 px-4 py-2 text-sm text-slate-200">Houston Ship Channel</span>
-      <span class="rounded-full border border-slate-800 bg-slate-900 px-4 py-2 text-sm text-slate-200">Port of Houston</span>
-      <span class="rounded-full border border-slate-800 bg-slate-900 px-4 py-2 text-sm text-slate-200">Baytown</span>
-      <span class="rounded-full border border-slate-800 bg-slate-900 px-4 py-2 text-sm text-slate-200">Pasadena</span>
-      <span class="rounded-full border border-slate-800 bg-slate-900 px-4 py-2 text-sm text-slate-200">Katy</span>
-      <span class="rounded-full border border-slate-800 bg-slate-900 px-4 py-2 text-sm text-slate-200">Sugar Land</span>
-      <span class="rounded-full border border-slate-800 bg-slate-900 px-4 py-2 text-sm text-slate-200">Pearland</span>
-      <span class="rounded-full border border-slate-800 bg-slate-900 px-4 py-2 text-sm text-slate-200">Humble</span>
-      <span class="rounded-full border border-slate-800 bg-slate-900 px-4 py-2 text-sm text-slate-200">Conroe</span>
-      <span class="rounded-full border border-slate-800 bg-slate-900 px-4 py-2 text-sm text-slate-200">Brookshire</span>
-    </div>
-  </section>
-
-  <!-- FAQ Section (SEO & AEO) -->
-  <section id="faq" class="border-t border-slate-800 bg-slate-900/40">
-    <div class="mx-auto max-w-4xl px-4 py-16 sm:px-6">
-      <h2 class="text-3xl font-extrabold text-white">Frequently Asked Questions</h2>
-      <div class="mt-8 space-y-4">
-        <div class="rounded-xl border border-slate-800 bg-slate-950 p-5">
-          <h3 class="text-base font-bold text-white">Can you clear a 5 mph derate on-site without towing the truck?</h3>
-          <p class="mt-2 text-sm text-slate-300">Yes. Regen2Zero dispatches directly to your truck's location in Greater Houston with heavy-duty OEM-level diagnostics to run forced regens, diagnose aftertreatment faults, and clear qualifying derates without a tow bill.</p>
-        </div>
-        <div class="rounded-xl border border-slate-800 bg-slate-950 p-5">
-          <h3 class="text-base font-bold text-white">Which diesel engines and commercial trucks do you service?</h3>
-          <p class="mt-2 text-sm text-slate-300">We service Class 8 semis, dump trucks, box trucks, and commercial fleets powered by Cummins, Detroit Diesel, PACCAR, Volvo, Mack, and medium-duty diesel engines.</p>
-        </div>
-        <div class="rounded-xl border border-slate-800 bg-slate-950 p-5">
-          <h3 class="text-base font-bold text-white">What areas around Houston does Regen2Zero cover?</h3>
-          <p class="mt-2 text-sm text-slate-300">We dispatch across Greater Houston including the Houston Ship Channel, Port of Houston, Baytown, Pasadena, Katy, Sugar Land, Pearland, Humble, Conroe, and Brookshire.</p>
-        </div>
-        <div class="rounded-xl border border-slate-800 bg-slate-950 p-5">
-          <h3 class="text-base font-bold text-white">Do you offer fleet pricing or pre-book discounts?</h3>
-          <p class="mt-2 text-sm text-slate-300">Yes. We offer a New Fleet Intro Rate for commercial accounts with multiple vehicles and a Pre-Book &amp; Save $250 promotion on qualifying scheduled services.</p>
-        </div>
+  <!-- Offers -->
+  <section id="offers" class="py-16 px-4 max-w-6xl mx-auto border-b border-zinc-800">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div class="bg-plate border-l-4 border-safety p-8">
+        <div class="text-safety text-xs font-bold uppercase tracking-[0.2em]">Scheduled Service</div>
+        <h3 class="font-display text-4xl font-extrabold uppercase text-white mt-2">Pre-Book &amp; Save $250</h3>
+        <p class="text-zinc-300 text-sm mt-3 leading-relaxed">Lock in preventive DPF &amp; carbon cleaning before a truck hits derate. Applies to qualifying commercial packages booked ahead of time.</p>
+        <a href="#quote" class="inline-block mt-6 text-safety font-display font-bold uppercase tracking-wider text-sm underline underline-offset-4 hover:text-yellow-300">Claim Preventive Slot &rarr;</a>
+      </div>
+      <div class="bg-plate border-l-4 border-zinc-500 p-8">
+        <div class="text-zinc-400 text-xs font-bold uppercase tracking-[0.2em]">Commercial Accounts</div>
+        <h3 class="font-display text-4xl font-extrabold uppercase text-white mt-2">New Fleet Intro Rate</h3>
+        <p class="text-zinc-300 text-sm mt-3 leading-relaxed">Multi-truck yard schedules designed to keep your trucks rolling during nights or weekends with predictable fleet pricing.</p>
+        <a href="#quote" class="inline-block mt-6 text-white font-display font-bold uppercase tracking-wider text-sm underline underline-offset-4 hover:text-safety">Request Fleet Rate &rarr;</a>
       </div>
     </div>
   </section>
 
-  <section id="quote" class="border-t border-slate-800 bg-slate-900/60">
-    <div class="mx-auto max-w-4xl px-4 py-16 sm:px-6">
-      <div class="rounded-2xl border border-slate-800 bg-slate-950 p-6 sm:p-10">
-        <h2 class="text-3xl font-extrabold text-white">Request Mobile Dispatch or Quote</h2>
-        <p class="mt-2 text-sm text-slate-400">
-          Fill out the details below or call <a href="tel:+13463376294" class="font-semibold text-amber-400 hover:underline">(346) 337-6294</a> for immediate dispatch.
-        </p>
-
-        <form id="dispatchForm" class="mt-8 grid gap-4 sm:grid-cols-2">
-          <div>
-            <label class="block text-xs font-semibold uppercase tracking-wide text-slate-400">Full Name *</label>
-            <input type="text" id="name" required placeholder="John Doe" class="mt-1 w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-2.5 text-white focus:border-amber-500 focus:outline-none" />
-          </div>
-          <div>
-            <label class="block text-xs font-semibold uppercase tracking-wide text-slate-400">Phone Number *</label>
-            <input type="tel" id="phone" required placeholder="(346) 555-0199" class="mt-1 w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-2.5 text-white focus:border-amber-500 focus:outline-none" />
-          </div>
-          <div>
-            <label class="block text-xs font-semibold uppercase tracking-wide text-slate-400">Truck Location (City / Zip)</label>
-            <input type="text" id="location" placeholder="Baytown, TX 77520" class="mt-1 w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-2.5 text-white focus:border-amber-500 focus:outline-none" />
-          </div>
-          <div>
-            <label class="block text-xs font-semibold uppercase tracking-wide text-slate-400">Service Needed</label>
-            <select id="service" class="mt-1 w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-2.5 text-white focus:border-amber-500 focus:outline-none">
-              <option>Forced Regen / Soot Clearing</option>
-              <option>Derate Reset / Diagnostic Scan</option>
-              <option>DPF / EGR / One Box Service</option>
-              <option>Fleet Intro Rate / Pre-Book ($250 Off)</option>
-            </select>
-          </div>
-          <div class="sm:col-span-2">
-            <label class="block text-xs font-semibold uppercase tracking-wide text-slate-400">Truck Make/Year &amp; Issue Details</label>
-            <textarea id="details" rows="3" placeholder="e.g., 2020 Freightliner Cascadia DD15, stuck in 5 mph derate, SPN 3719..." class="mt-1 w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-2.5 text-white focus:border-amber-500 focus:outline-none"></textarea>
-          </div>
-          <div class="sm:col-span-2 flex flex-col sm:flex-row gap-3 pt-2">
-            <button type="submit" class="inline-flex items-center justify-center rounded-xl bg-amber-500 px-6 py-3.5 text-base font-extrabold text-slate-950 hover:bg-amber-400 transition">
-              Send via WhatsApp Dispatch
-            </button>
-            <a href="tel:+13463376294" class="inline-flex items-center justify-center rounded-xl border border-slate-700 px-6 py-3.5 text-base font-semibold text-white hover:bg-slate-800 transition">
-              Or Call (346) 337-6294
-            </a>
-          </div>
-          <p class="sm:col-span-2 text-xs text-slate-500">
-            By submitting, you agree to our <a href="/privacy.html" class="underline hover:text-slate-300">Privacy Policy</a>.
-          </p>
-        </form>
+  <!-- Field Photos -->
+  <section id="gallery" class="py-16 md:py-20 px-4 max-w-6xl mx-auto border-b border-zinc-800">
+    <div class="mb-8">
+      <span class="text-safety text-xs font-bold uppercase tracking-[0.2em]">Verified Field Work</span>
+      <h2 class="font-display text-4xl md:text-5xl font-extrabold uppercase text-white mt-1">Recent Jobs in Greater Houston</h2>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+      <div class="border border-zinc-800 bg-steel overflow-hidden">
+        <img src="assets/gallery/mobile-dpf-techs-houston.jpg" alt="Technicians performing mobile diesel engine service in Houston" loading="lazy" class="w-full h-60 object-cover hover:scale-105 transition duration-300" />
+      </div>
+      <div class="border border-zinc-800 bg-steel overflow-hidden">
+        <img src="assets/gallery/semi-truck-dpf-regen.jpg" alt="Semi truck mobile DPF regen on site" loading="lazy" class="w-full h-60 object-cover hover:scale-105 transition duration-300" />
+      </div>
+      <div class="border border-zinc-800 bg-steel overflow-hidden">
+        <img src="assets/gallery/dump-truck-mobile-regen.jpg" alt="Dump truck on-site forced regen service" loading="lazy" class="w-full h-60 object-cover hover:scale-105 transition duration-300" />
+      </div>
+      <div class="border border-zinc-800 bg-steel overflow-hidden">
+        <img src="assets/gallery/heavy-duty-engine-service.jpg" alt="Heavy-duty diesel engine diagnostics and DPF cleaning" loading="lazy" class="w-full h-60 object-cover hover:scale-105 transition duration-300" />
       </div>
     </div>
   </section>
 
-  <footer class="border-t border-slate-800 bg-slate-950 py-8 text-center text-sm text-slate-500">
-    <div class="mx-auto flex max-w-6xl flex-col sm:flex-row items-center justify-between gap-4 px-4 sm:px-6">
-      <div>&copy; 2026 Regen2Zero. Mobile DPF Cleaning &amp; Aftertreatment Dispatch &mdash; Greater Houston, TX.</div>
-      <div class="flex items-center gap-6">
-        <a href="tel:+13463376294" class="hover:text-white">(346) 337-6294</a>
-        <a href="/privacy.html" class="hover:text-white">Privacy Policy</a>
+  <!-- Field Videos (Lite Click-to-Load Vertical YouTube Clips) -->
+  <section id="videos" class="py-16 md:py-20 px-4 max-w-6xl mx-auto border-b border-zinc-800">
+    <div class="mb-8">
+      <span class="text-safety text-xs font-bold uppercase tracking-[0.2em]">On-Site Clips</span>
+      <h2 class="font-display text-4xl md:text-5xl font-extrabold uppercase text-white mt-1">Watch Our Units at Work</h2>
+    </div>
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
+      <div class="yt-lite relative aspect-[9/16] w-full overflow-hidden bg-steel border border-zinc-800 cursor-pointer group" data-id="TVxML00q-sE" data-title="Regen2Zero Mobile DPF Dispatch Clip 1">
+        <img src="https://i.ytimg.com/vi/TVxML00q-sE/hqdefault.jpg" alt="Mobile DPF cleaning clip 1" loading="lazy" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition" />
+        <button type="button" aria-label="Play video" class="absolute inset-0 flex items-center justify-center"><span class="flex h-12 w-12 items-center justify-center bg-safety text-black group-hover:scale-110 transition"><svg class="h-5 w-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+      </div>
+      <div class="yt-lite relative aspect-[9/16] w-full overflow-hidden bg-steel border border-zinc-800 cursor-pointer group" data-id="8IkmVz04W_g" data-title="Regen2Zero Mobile DPF Dispatch Clip 2">
+        <img src="https://i.ytimg.com/vi/8IkmVz04W_g/hqdefault.jpg" alt="Mobile DPF cleaning clip 2" loading="lazy" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition" />
+        <button type="button" aria-label="Play video" class="absolute inset-0 flex items-center justify-center"><span class="flex h-12 w-12 items-center justify-center bg-safety text-black group-hover:scale-110 transition"><svg class="h-5 w-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+      </div>
+      <div class="yt-lite relative aspect-[9/16] w-full overflow-hidden bg-steel border border-zinc-800 cursor-pointer group" data-id="8lTKBJUUFbs" data-title="Regen2Zero Mobile DPF Dispatch Clip 3">
+        <img src="https://i.ytimg.com/vi/8lTKBJUUFbs/hqdefault.jpg" alt="Mobile DPF cleaning clip 3" loading="lazy" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition" />
+        <button type="button" aria-label="Play video" class="absolute inset-0 flex items-center justify-center"><span class="flex h-12 w-12 items-center justify-center bg-safety text-black group-hover:scale-110 transition"><svg class="h-5 w-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+      </div>
+      <div class="yt-lite relative aspect-[9/16] w-full overflow-hidden bg-steel border border-zinc-800 cursor-pointer group" data-id="BSSlp6R8MwU" data-title="Regen2Zero Mobile DPF Dispatch Clip 4">
+        <img src="https://i.ytimg.com/vi/BSSlp6R8MwU/hqdefault.jpg" alt="Mobile DPF cleaning clip 4" loading="lazy" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition" />
+        <button type="button" aria-label="Play video" class="absolute inset-0 flex items-center justify-center"><span class="flex h-12 w-12 items-center justify-center bg-safety text-black group-hover:scale-110 transition"><svg class="h-5 w-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+      </div>
+      <div class="yt-lite relative aspect-[9/16] w-full overflow-hidden bg-steel border border-zinc-800 cursor-pointer group" data-id="NtDJTAE4qD4" data-title="Regen2Zero Mobile DPF Dispatch Clip 5">
+        <img src="https://i.ytimg.com/vi/NtDJTAE4qD4/hqdefault.jpg" alt="Mobile DPF cleaning clip 5" loading="lazy" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition" />
+        <button type="button" aria-label="Play video" class="absolute inset-0 flex items-center justify-center"><span class="flex h-12 w-12 items-center justify-center bg-safety text-black group-hover:scale-110 transition"><svg class="h-5 w-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+      </div>
+      <div class="yt-lite relative aspect-[9/16] w-full overflow-hidden bg-steel border border-zinc-800 cursor-pointer group" data-id="2ELcoT3ClbQ" data-title="Regen2Zero Mobile DPF Dispatch Clip 6">
+        <img src="https://i.ytimg.com/vi/2ELcoT3ClbQ/hqdefault.jpg" alt="Mobile DPF cleaning clip 6" loading="lazy" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition" />
+        <button type="button" aria-label="Play video" class="absolute inset-0 flex items-center justify-center"><span class="flex h-12 w-12 items-center justify-center bg-safety text-black group-hover:scale-110 transition"><svg class="h-5 w-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+      </div>
+      <div class="yt-lite relative aspect-[9/16] w-full overflow-hidden bg-steel border border-zinc-800 cursor-pointer group" data-id="X1e5iCpwIvo" data-title="Regen2Zero Mobile DPF Dispatch Clip 7">
+        <img src="https://i.ytimg.com/vi/X1e5iCpwIvo/hqdefault.jpg" alt="Mobile DPF cleaning clip 7" loading="lazy" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition" />
+        <button type="button" aria-label="Play video" class="absolute inset-0 flex items-center justify-center"><span class="flex h-12 w-12 items-center justify-center bg-safety text-black group-hover:scale-110 transition"><svg class="h-5 w-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Area -->
+  <section id="areas" class="py-16 px-4 max-w-6xl mx-auto border-b border-zinc-800">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
+      <div>
+        <span class="text-safety text-xs font-bold uppercase tracking-[0.2em]">Dispatch Coverage</span>
+        <h2 class="font-display text-4xl font-extrabold uppercase text-white mt-1">Greater Houston Area</h2>
+        <p class="text-zinc-400 text-sm mt-3">Direct dispatch to truck yards, ports, distribution centers, and highway corridors.</p>
+      </div>
+      <div class="md:col-span-2 grid grid-cols-2 sm:grid-cols-3 gap-2 text-sm text-zinc-200 font-medium">
+        <div class="bg-steel border border-zinc-800 px-4 py-3">Houston Ship Channel</div>
+        <div class="bg-steel border border-zinc-800 px-4 py-3">Baytown</div>
+        <div class="bg-steel border border-zinc-800 px-4 py-3">Pasadena</div>
+        <div class="bg-steel border border-zinc-800 px-4 py-3">Katy / I-10 West</div>
+        <div class="bg-steel border border-zinc-800 px-4 py-3">Conroe / The Woodlands</div>
+        <div class="bg-steel border border-zinc-800 px-4 py-3">Sugar Land / Beltway 8</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-16 px-4 max-w-6xl mx-auto border-b border-zinc-800">
+    <div class="mb-8">
+      <span class="text-safety text-xs font-bold uppercase tracking-[0.2em]">Straight Answers</span>
+      <h2 class="font-display text-4xl font-extrabold uppercase text-white mt-1">DPF &amp; Derate FAQ</h2>
+    </div>
+    <div class="space-y-3 max-w-3xl">
+      <details class="bg-steel border border-zinc-800 p-5 group">
+        <summary class="font-display text-xl font-bold uppercase text-white cursor-pointer flex justify-between items-center">
+          Can you clear a 5 mph derate on-site?
+          <span class="text-safety">+</span>
+        </summary>
+        <p class="text-zinc-400 text-sm mt-3 leading-relaxed">In most cases, yes. We diagnose the active fault codes, run the appropriate cleaning or forced regen, and reset the aftertreatment counters so you avoid towing fees.</p>
+      </details>
+      <details class="bg-steel border border-zinc-800 p-5 group">
+        <summary class="font-display text-xl font-bold uppercase text-white cursor-pointer flex justify-between items-center">
+          What trucks and engines do you service?
+          <span class="text-safety">+</span>
+        </summary>
+        <p class="text-zinc-400 text-sm mt-3 leading-relaxed">Freightliner One-Box, Peterbilt, Kenworth, Volvo, Mack, Cummins, PACCAR, Powerstroke, plus vocational dump trucks, heavy equipment, and marine diesel engines.</p>
+      </details>
+      <details class="bg-steel border border-zinc-800 p-5 group">
+        <summary class="font-display text-xl font-bold uppercase text-white cursor-pointer flex justify-between items-center">
+          Do you offer scheduled fleet service?
+          <span class="text-safety">+</span>
+        </summary>
+        <p class="text-zinc-400 text-sm mt-3 leading-relaxed">Yes. We work directly in fleet yards during downtime to prevent derates and keep trucks on the road.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Direct Dispatch / Quote -->
+  <section id="quote" class="py-16 md:py-24 px-4 max-w-6xl mx-auto">
+    <div class="bg-steel border-2 border-safety p-8 md:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+      <div>
+        <div class="text-safety text-xs font-bold uppercase tracking-[0.2em]">Ready to Roll</div>
+        <h2 class="font-display text-4xl md:text-5xl font-extrabold uppercase text-white mt-1">Need a Truck Back on the Road?</h2>
+        <p class="text-zinc-300 text-sm md:text-base mt-3 max-w-xl">Call or text your truck location, engine make, and dashboard fault light for immediate mobile dispatch across Greater Houston.</p>
+      </div>
+      <div class="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+        <a href="tel:3463376294" class="text-center bg-safety text-black font-display font-extrabold uppercase tracking-wider text-lg px-8 py-4 hover:bg-yellow-400 transition whitespace-nowrap">
+          Call (346) 337-6294
+        </a>
+        <a href="mailto:regen2zero@gmail.com" class="text-center bg-plate border border-zinc-600 text-white font-display font-bold uppercase tracking-wider text-lg px-8 py-4 hover:border-safety hover:text-safety transition whitespace-nowrap">
+          Email Dispatch
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-zinc-800 bg-black py-10 px-4">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
+      <div>
+        <strong class="text-zinc-300 uppercase tracking-wider">Regen2Zero</strong> &bull; Greater Houston Mobile DPF Cleaning &amp; Forced Regens
+      </div>
+      <div class="flex items-center gap-5">
+        <a href="tel:3463376294" class="hover:text-safety">(346) 337-6294</a>
+        <a href="mailto:regen2zero@gmail.com" class="hover:text-safety">regen2zero@gmail.com</a>
+        <a href="privacy.html" class="hover:text-safety underline">Privacy Policy</a>
       </div>
     </div>
   </footer>
 
   <script>
-    document.getElementById('dispatchForm').addEventListener('submit', function(e) {
-      e.preventDefault();
-      const name = document.getElementById('name').value.trim();
-      const phone = document.getElementById('phone').value.trim();
-      const location = document.getElementById('location').value.trim();
-      const service = document.getElementById('service').value;
-      const details = document.getElementById('details').value.trim();
-      const msg = `Hi Regen2Zero Dispatch,%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0ALocation: ${encodeURIComponent(location)}%0AService: ${encodeURIComponent(service)}%0ADetails: ${encodeURIComponent(details)}`;
-      window.open(`https://wa.me/13463376294?text=${msg}`, '_blank');
+    document.querySelectorAll('.yt-lite').forEach(el => {
+      el.addEventListener('click', () => {
+        const id = el.dataset.id;
+        const title = el.dataset.title || 'Regen2Zero video';
+        el.innerHTML = `<iframe class="w-full h-full" src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="${title}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+      });
     });
   </script>
-
-
-<!-- Recent Job-Site Photos -->
-<section id="gallery" class="py-16 px-4 max-w-6xl mx-auto">
-  <div class="text-center mb-10">
-    <h2 class="text-3xl font-bold text-white">Recent Jobs Across Greater Houston</h2>
-    <p class="text-slate-400 mt-2">On-site mobile DPF cleanings, forced regens, and fleet service—no towing needed.</p>
-  </div>
-  <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-    <img src="assets/gallery/mobile-dpf-techs-houston.jpg" alt="Technicians performing mobile diesel engine service in Houston" loading="lazy" class="w-full h-56 object-cover rounded-2xl border border-slate-800" />
-    <img src="assets/gallery/semi-truck-dpf-regen.jpg" alt="Semi truck mobile DPF regen on site" loading="lazy" class="w-full h-56 object-cover rounded-2xl border border-slate-800" />
-    <img src="assets/gallery/dump-truck-mobile-regen.jpg" alt="Dump truck on-site forced regen service" loading="lazy" class="w-full h-56 object-cover rounded-2xl border border-slate-800" />
-    <img src="assets/gallery/heavy-duty-engine-service.jpg" alt="Heavy-duty diesel engine diagnostics and DPF cleaning" loading="lazy" class="w-full h-56 object-cover rounded-2xl border border-slate-800" />
-  </div>
-</section>
-
-<!-- Field Videos (Lite Click-to-Load Vertical YouTube Clips) -->
-<section id="videos" class="py-16 px-4 max-w-6xl mx-auto">
-  <div class="text-center mb-10">
-    <h2 class="text-3xl font-bold text-white">See Our Mobile Dispatch in Action</h2>
-    <p class="text-slate-400 mt-2">Real on-site DPF cleanings, forced regens, and derate resets across Greater Houston.</p>
-  </div>
-  <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
-    <div class="yt-lite relative aspect-[9/16] w-full overflow-hidden rounded-2xl bg-slate-900 border border-slate-800 cursor-pointer group" data-id="TVxML00q-sE" data-title="Regen2Zero Mobile DPF Dispatch Clip 1">
-      <img src="https://i.ytimg.com/vi/TVxML00q-sE/hqdefault.jpg" alt="Mobile DPF cleaning clip 1" loading="lazy" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition" />
-      <button type="button" aria-label="Play video" class="absolute inset-0 flex items-center justify-center"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-amber-500 text-slate-950 shadow-lg group-hover:scale-110 transition"><svg class="h-6 w-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
-    </div>
-    <div class="yt-lite relative aspect-[9/16] w-full overflow-hidden rounded-2xl bg-slate-900 border border-slate-800 cursor-pointer group" data-id="8IkmVz04W_g" data-title="Regen2Zero Mobile DPF Dispatch Clip 2">
-      <img src="https://i.ytimg.com/vi/8IkmVz04W_g/hqdefault.jpg" alt="Mobile DPF cleaning clip 2" loading="lazy" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition" />
-      <button type="button" aria-label="Play video" class="absolute inset-0 flex items-center justify-center"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-amber-500 text-slate-950 shadow-lg group-hover:scale-110 transition"><svg class="h-6 w-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
-    </div>
-    <div class="yt-lite relative aspect-[9/16] w-full overflow-hidden rounded-2xl bg-slate-900 border border-slate-800 cursor-pointer group" data-id="8lTKBJUUFbs" data-title="Regen2Zero Mobile DPF Dispatch Clip 3">
-      <img src="https://i.ytimg.com/vi/8lTKBJUUFbs/hqdefault.jpg" alt="Mobile DPF cleaning clip 3" loading="lazy" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition" />
-      <button type="button" aria-label="Play video" class="absolute inset-0 flex items-center justify-center"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-amber-500 text-slate-950 shadow-lg group-hover:scale-110 transition"><svg class="h-6 w-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
-    </div>
-    <div class="yt-lite relative aspect-[9/16] w-full overflow-hidden rounded-2xl bg-slate-900 border border-slate-800 cursor-pointer group" data-id="BSSlp6R8MwU" data-title="Regen2Zero Mobile DPF Dispatch Clip 4">
-      <img src="https://i.ytimg.com/vi/BSSlp6R8MwU/hqdefault.jpg" alt="Mobile DPF cleaning clip 4" loading="lazy" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition" />
-      <button type="button" aria-label="Play video" class="absolute inset-0 flex items-center justify-center"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-amber-500 text-slate-950 shadow-lg group-hover:scale-110 transition"><svg class="h-6 w-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
-    </div>
-    <div class="yt-lite relative aspect-[9/16] w-full overflow-hidden rounded-2xl bg-slate-900 border border-slate-800 cursor-pointer group" data-id="NtDJTAE4qD4" data-title="Regen2Zero Mobile DPF Dispatch Clip 5">
-      <img src="https://i.ytimg.com/vi/NtDJTAE4qD4/hqdefault.jpg" alt="Mobile DPF cleaning clip 5" loading="lazy" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition" />
-      <button type="button" aria-label="Play video" class="absolute inset-0 flex items-center justify-center"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-amber-500 text-slate-950 shadow-lg group-hover:scale-110 transition"><svg class="h-6 w-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
-    </div>
-    <div class="yt-lite relative aspect-[9/16] w-full overflow-hidden rounded-2xl bg-slate-900 border border-slate-800 cursor-pointer group" data-id="2ELcoT3ClbQ" data-title="Regen2Zero Mobile DPF Dispatch Clip 6">
-      <img src="https://i.ytimg.com/vi/2ELcoT3ClbQ/hqdefault.jpg" alt="Mobile DPF cleaning clip 6" loading="lazy" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition" />
-      <button type="button" aria-label="Play video" class="absolute inset-0 flex items-center justify-center"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-amber-500 text-slate-950 shadow-lg group-hover:scale-110 transition"><svg class="h-6 w-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
-    </div>
-    <div class="yt-lite relative aspect-[9/16] w-full overflow-hidden rounded-2xl bg-slate-900 border border-slate-800 cursor-pointer group" data-id="X1e5iCpwIvo" data-title="Regen2Zero Mobile DPF Dispatch Clip 7">
-      <img src="https://i.ytimg.com/vi/X1e5iCpwIvo/hqdefault.jpg" alt="Mobile DPF cleaning clip 7" loading="lazy" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition" />
-      <button type="button" aria-label="Play video" class="absolute inset-0 flex items-center justify-center"><span class="flex h-14 w-14 items-center justify-center rounded-full bg-amber-500 text-slate-950 shadow-lg group-hover:scale-110 transition"><svg class="h-6 w-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button>
-    </div>
-  </div>
-</section>
-<script>
-  document.querySelectorAll('.yt-lite').forEach(el => {
-    el.addEventListener('click', () => {
-      const id = el.dataset.id;
-      const title = el.dataset.title || 'Regen2Zero video';
-      el.innerHTML = `<iframe class="w-full h-full" src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="${title}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
-    });
-  });
-</script>
-
 </body>
 </html>
