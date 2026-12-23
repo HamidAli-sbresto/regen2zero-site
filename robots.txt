@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://regen2zero.com/sitemap.xml
